@@ -1,0 +1,6 @@
+@ITSAuthentication_HostAddress = http://localhost:5244
+
+GET {{ITSAuthentication_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
